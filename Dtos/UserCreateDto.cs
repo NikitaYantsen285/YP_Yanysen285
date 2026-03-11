@@ -1,0 +1,28 @@
+namespace api_for_site_nikita.Dtos;
+
+public sealed class UserCreateDto
+{
+
+
+
+
+    public string Fio { get; set; }
+
+
+
+    public string Phone { get; set; }
+
+
+
+    public string Login { get; set; }
+
+
+
+    public string Password { get; set; }
+
+
+
+    public string Type { get; set; }
+
+
+}
